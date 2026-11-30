@@ -1,7 +1,7 @@
 // 此檔案由 tools/check-welfare-updates.mjs 自動產生，請勿直接編輯。
 window.WELFARE_REVIEW_QUEUE = {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-11-23T08:31:10.050Z",
+  "generatedAt": "2026-11-30T09:21:46.194Z",
   "pending": [
     {
       "id": "taoyuan-indigenous-senior-card-1793603088842",
@@ -25,8 +25,8 @@ window.WELFARE_REVIEW_QUEUE = {
   ],
   "history": [],
   "lastRun": {
-    "startedAt": "2026-11-23T08:30:51.618Z",
-    "finishedAt": "2026-11-23T08:31:10.050Z",
+    "startedAt": "2026-11-30T09:21:28.142Z",
+    "finishedAt": "2026-11-30T09:21:46.194Z",
     "checked": 7,
     "changed": 0,
     "initialized": 0,
