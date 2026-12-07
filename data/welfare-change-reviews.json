@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-11-30T09:21:46.194Z",
+  "generatedAt": "2026-12-07T09:20:05.513Z",
   "pending": [
     {
       "id": "taoyuan-indigenous-senior-card-1793603088842",
@@ -8,34 +8,36 @@
       "title": "桃園市原民敬老卡",
       "sourceName": "桃園市市民卡－原民敬老卡",
       "sourceUrl": "https://typass.tycg.gov.tw/citizen-card-intro/view?id=06",
-      "detectedAt": "2026-11-02T07:04:48.842Z",
+      "detectedAt": "2026-12-07T09:19:27.801Z",
       "previousHash": "409379957531fe037ee8d68d34e5a71958a7db00a28246b6365adfe0546a1a4d",
-      "currentHash": "6dcbe5488371c82d33e3df29c0019425c3587a93f6ca7dcbec46fe7acf2b0b8f",
+      "currentHash": "b16af03d358c463003634211fd9127edf055c5ee14e56ce9552a5fccce309a00",
       "addedSignals": [
-        "桃園市市民卡提供敬老卡之卡別，凡持有敬老卡即享有點數補助優惠， 復興區補助1000點、其他地區補助800點， 可應用在下列情境中：(以下僅限實體卡適用) 搭乘簽約公車路線(含市區、公路及國道客運)5折「全額扣除社福點數」。",
-        "搭乘桃園捷運35折(僅限實體卡適用)「全額扣除社福點數」。"
+        "科技執法通知服務"
       ],
-      "removedSignals": [
-        "桃園市市民卡提供敬老卡之卡別，凡持有敬老卡即享有點數補助優惠， 復興區補助1000點、其他地區補助800點， 可應用在下列情境中： 搭乘簽約公車路線(含市區、公路及國道客運)5折「全額扣除社福點數」。",
-        "搭乘桃園機場捷運35折「全額扣除社福點數」。"
-      ],
+      "removedSignals": [],
       "status": "pending"
     }
   ],
   "history": [],
   "lastRun": {
-    "startedAt": "2026-11-30T09:21:28.142Z",
-    "finishedAt": "2026-11-30T09:21:46.194Z",
-    "checked": 7,
-    "changed": 0,
+    "startedAt": "2026-12-07T09:19:26.339Z",
+    "finishedAt": "2026-12-07T09:20:05.513Z",
+    "checked": 6,
+    "changed": 1,
     "initialized": 0,
-    "failed": 1,
+    "failed": 2,
     "errors": [
       {
         "benefitId": "taoyuan-indigenous-senior-dentures-2026",
         "title": "115年度桃園市原住民族長者裝置假牙補助",
         "url": "https://ipb.tycg.gov.tw/News_Content.aspx?n=10988&s=1718115&sms=14505",
         "message": "HTTP 404"
+      },
+      {
+        "benefitId": "taoyuan-indigenous-housing-purchase-repair",
+        "title": "桃園市經濟弱勢原住民族建購及修繕住宅補助",
+        "url": "https://ipb.tycg.gov.tw/News_Content.aspx?n=11006&s=1578621",
+        "message": "連線逾時"
       }
     ]
   }
